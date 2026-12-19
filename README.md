@@ -1,5 +1,7 @@
 # CommunityMentions plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rdoyle99-communitymentions-plugin-241287a9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rdoyle99-communitymentions-plugin-241287a9)
+
 Which subreddits AI answers cite, for AI agents (Claude, ChatGPT, Cursor, Grok Build).
 
 This plugin connects your agent to the CommunityMentions MCP server at `https://communitymentions.com/api/mcp` (streamable HTTP, no sign-in) and adds a skill that tells the agent which tool to use.
